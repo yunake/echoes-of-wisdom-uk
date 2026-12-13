@@ -1,0 +1,14 @@
+{
+  "Title_PressAnyButton": "Натисніть будь-яку кнопку",
+  "Title_SaveSlot_File_00": "Файл 1",
+  "Title_SaveSlot_File_01": "Файл 2",
+  "Title_SaveSlot_FromTheBeginning": "Нова гра",
+  "Title_SaveSlot_Message": "Виберіть файл для завантаження.",
+  "Title_SaveSlot_Dialog__Message_01": "Почати нову пригоду?",
+  "Title_SaveSlot_Copy_Dialog_Message": "Скопіювати цей файл?",
+  "Title_SaveSlot_Copy_CopyConfirmation_Message": "Файл скопійовано.",
+  "Title_SaveSlot_Delete_Dialog_ButtonExplanation_01": "Видалений файл відновити неможливо. Видалити?",
+  "Title_SaveSlot_Delete_DeleteConfirmation_Message": "Файл видалено.",
+  "Title_SaveSlot_Delete_Dialog_Button00": "Видалити",
+  "Title_SaveSlot_Copy_Dialog_ErrorMessage00": "Обидва файли зайняті. Для копіювання\nпотрібен вільний файл."
+}

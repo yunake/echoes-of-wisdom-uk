@@ -1,0 +1,13 @@
+{
+  "Dialog_Choices_Yes": "Так",
+  "Dialog_Choices_No": "Ні",
+  "Dialog_OK": "Гаразд",
+  "Dialog_Cancel": "Скасувати",
+  "Dialog_Continue": "Продовжити",
+  "Dialog_Quit_HorseRace": "Припинити перегони за прапорцями?",
+  "Dialog_Quit_MiniGameAcorn": "Припинити збирати жолуді?",
+  "Dialog_Quit_GerudoMinigame": "Завершити гру з манго?",
+  "Dialog_Quit_BattleChallenge": "Завершити тренування?",
+  "Dialog_Quit_GoronRace": "Припинити перегони горонів?",
+  "Dialog_Quit_Gliding": "Завершити політ на планері?"
+}

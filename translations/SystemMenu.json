@@ -1,0 +1,14 @@
+{
+  "SystemMenu_Save": "Зберегти",
+  "SystemMenu_Load": "Завантажити",
+  "SystemMenu_Tutorial": "Поради",
+  "SystemMenu_ReturnToTitle": "Головне меню",
+  "SystemMenu_ReturnToTitle_Message": "Повернутися до головного меню?\nНезбережений поступ буде втрачено.",
+  "SystemMenu_Save_Dialog_Message": "Зберегти гру?",
+  "SystemMenu_Save_Dialog_Message_Completion": "Гру збережено.",
+  "SystemMenu_Save_Dialog_Message_Saving": "Збереження…",
+  "SystemMenu_Load_List_Message": "Яке збереження завантажити?",
+  "SystemMenu_Load_Dialog_Message": "Завантажити це збереження?",
+  "SystemMenu_Load_List_Autosave": "Автозбереження",
+  "OperationGuide_BasicOperation": "Основи керування"
+}
