@@ -1,6 +1,10 @@
 # The Legend of Zelda: Echoes of Wisdom українською
 
 [![Build](https://github.com/yunake/echoes-of-wisdom-uk/actions/workflows/build.yml/badge.svg)](https://github.com/yunake/echoes-of-wisdom-uk/actions/workflows/build.yml)
+**[Тестова версія з перекладом сюжету](full/README.md)** · [Завантажити переклад і програму для збірки](https://github.com/yunake/echoes-of-wisdom-uk/releases/download/v0.2.0-beta.1/Ukrainian-Source.zip)
+
+## Стабільна версія інтерфейсу
+
 [**Завантажити Ukrainian.zip**](https://github.com/yunake/echoes-of-wisdom-uk/releases/latest/download/Ukrainian.zip) · [Усі випуски](https://github.com/yunake/echoes-of-wisdom-uk/releases)
 
 Неофіційний український переклад інтерфейсу. У версії 0.1.0 перекладено 72 рядки у п’яти файлах, зокрема підказку на титульному екрані, вибір збереження, кнопки та частину системних повідомлень. Сюжетні діалоги й назви локацій залишаються англійською.

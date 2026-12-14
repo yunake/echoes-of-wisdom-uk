@@ -18,6 +18,10 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest -v
       - run: python3 build.py
+      - run: python3 full/build_full.py
+      - run: |
+          git archive --format=zip -o dist/Ukrainian-Source.zip HEAD:full
+          cd dist && sha256sum Ukrainian-Source.zip > Ukrainian-Source.zip.sha256
       - run: cd dist && sha256sum -c Ukrainian.zip.sha256
       - uses: actions/upload-artifact@v4
         with:
@@ -37,6 +41,13 @@ jobs:
           name: Ukrainian
       - run: |
           sha256sum -c Ukrainian.zip.sha256
+          sha256sum -c Ukrainian-Source.zip.sha256
+          if [[ "$GITHUB_REF_NAME" == *-beta.* ]]; then
+            gh release create "$GITHUB_REF_NAME" Ukrainian-Source.zip Ukrainian-Source.zip.sha256 --prerelease --verify-tag \
+              --repo "$GITHUB_REPOSITORY" --title "Український переклад сюжету · $GITHUB_REF_NAME" \
+              --notes "Тестовий переклад усієї гри з машинною чернеткою й частковою редактурою. Потрібна власна RomFS v196608. [Інструкція](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_REF_NAME/full/README.md)."
+            exit 0
+          fi
           gh release create "$GITHUB_REF_NAME" Ukrainian.zip Ukrainian.zip.sha256 \
             --repo "$GITHUB_REPOSITORY" --verify-tag \
             --title "Відлуння мудрості · $GITHUB_REF_NAME" \
